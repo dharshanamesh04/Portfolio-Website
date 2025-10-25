@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juthuka Dharshan Amesh | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Overlay -->
+<div class="bg-overlay"></div>
+
+<!-- Menu Toggle Button -->
+<button class="menu-toggle" onclick="toggleMenu()">MENU</button>
+
+<!-- Fullscreen Navigation -->
+<div class="fullscreen-nav" id="fullscreenNav">
+  <button class="close-btn" onclick="toggleMenu()">CLOSE</button>
+  <nav>
+    <a href="#personal-info" onclick="toggleMenu()">About</a>
+    <a href="#skills" onclick="toggleMenu()">Skills</a>
+    <a href="#projects" onclick="toggleMenu()">Projects</a>
+    <a href="#certifications" onclick="toggleMenu()">Certifications</a>
+    <a href="#achievements" onclick="toggleMenu()">Achievements</a>
+    <a href="#hobbies" onclick="toggleMenu()">Hobbies</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
+  </nav>
+</div>
+
+<!-- Hero Section -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>Juthuka Dharshan Amesh</h1>
+    <p class="subtitle">Computer Science & AI | Developer | AI/ML Enthusiast</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn">Contact Me</a>
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+    <div class="profile-photo">
+      <img src="profilephoto.jpg" alt="Profile Photo">
+    </div>
+  </div>
+</header>
+
+<!-- Bottom Navigation Bar -->
+<div class="bottom-nav">
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#hobbies">Hobbies</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- About Section -->
+<section id="personal-info" class="section">
+  <div class="section-content">
+    <h2>About Me</h2>
+    <p>
+      I am pursuing B Tech in Computer Science and Engineering with a specialization in Artificial Intelligence at Pragati Engineering College.
+      I am passionate about leveraging technology to solve real-world challenges and committed to continuous learning and innovation.
+    </p>
+    <p>
+      Let's connect and collaborate! 🚀
+    </p>
+    <p>
+      Check out my coding profiles: 
+      <a href="https://leetcode.com/u/dharshan_amesh/" target="_blank">LeetCode</a>, 
+      <a href="https://www.codechef.com/users/dharshan_amesh" target="_blank">CodeChef</a>, 
+      <a href="https://github.com/dharshanamesh04" target="_blank">GitHub</a>, 
+      <a href="https://www.hackerrank.com/profile/22a31a43f0" target="_blank">HackerRank</a>, 
+      <a href="https://linkedin.com/in/dharshan-amesh04" target="_blank">LinkedIn</a>.
+    </p>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section">
+  <div class="section-content">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+      <div class="skill-card"><i class="devicon-java-plain colored"></i><span>Java</span></div>
+      <div class="skill-card"><i class="devicon-html5-plain colored"></i><span>HTML</span></div>
+      <div class="skill-card"><i class="devicon-css3-plain colored"></i><span>CSS</span></div>
+      <div class="skill-card"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+      <div class="skill-card"><i class="devicon-tailwindcss-plain colored"></i><span>Tailwind CSS</span></div>
+      <div class="skill-card"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+      <div class="skill-card"><i class="devicon-tensorflow-original colored"></i><span>TensorFlow</span></div>
+      <div class="skill-card"><i class="devicon-keras-plain colored"></i><span>Keras</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+  <div class="section-content">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <img src="FiletoQRcode.png" alt="File to QR Code" class="project-img">
+        <div class="project-info">
+          <h3>File to QR Code</h3>
+          <p>Desktop application to generate QR codes from files using Python & Tkinter.</p>
+          <div class="project-buttons">
+            <a href="https://github.com/dharshanamesh04/file-to-qr-code" target="_blank">Repository</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="QuickQuizApp.png" alt="Quick Quiz App" class="project-img">
+        <div class="project-info">
+          <h3>Quick Quiz App</h3>
+          <p>Web-based quiz with real-time scoring, timer, and dynamic question rendering.</p>
+          <div class="project-buttons">
+            <a href="https://github.com/dharshanamesh04/quick-quiz-app" target="_blank">Repository</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://via.placeholder.com/400x250/c9a96e/ffffff?text=Portfolio+Website" alt="Portfolio Website" class="project-img">
+        <div class="project-info">
+          <h3>Personal Portfolio</h3>
+          <p>Responsive portfolio website showcasing projects, skills, and achievements.</p>
+          <div class="project-buttons">
+            <a href="https://github.com/dharshanamesh04/portfolio" target="_blank">Repository</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications" class="section">
+  <div class="section-content">
+    <h2>Certifications</h2>
+
+    <div class="filter-tabs">
+      <button class="tab active" onclick="filterCerts('all')">All</button>
+      <button class="tab" onclick="filterCerts('certification')">Certifications</button>
+      <button class="tab" onclick="filterCerts('internship')">Internships</button>
+      <button class="tab" onclick="filterCerts('course')">Courses</button>
+    </div>
+
+    <div class="certifications-grid">
+      <div class="cert-card certification">
+        <img src="salesforceaiassociate.png" alt="Salesforce AI Associate">
+        <div class="cert-info">
+          <h3>Salesforce AI Associate</h3>
+          <p>Global Certification, Oct 2024</p>
+          <a href="#" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card certification">
+        <img src="agentforcespecialist.jpg" alt="Agentforce Specialist">
+        <div class="cert-info">
+          <h3>Agentforce Specialist</h3>
+          <p>Salesforce Certified, Oct 2025</p>
+          <a href="#" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card certification">
+        <img src="nptelpds.png" alt="Python for Data Science">
+        <div class="cert-info">
+          <h3>Python for Data Science</h3>
+          <p>NPTEL Elite Certification, Jul–Aug 2024</p>
+          <a href="#" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card internship">
+        <img src="googleaiml.png" alt="AI-ML Virtual Internship">
+        <div class="cert-info">
+          <h3>AI-ML Virtual Internship</h3>
+          <p>Google for Developers & EduSkills (AICTE), 2024</p>
+          <a href="#" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card internship">
+        <img src="webfullstack.png" alt="Web Full Stack Internship">
+        <div class="cert-info">
+          <h3>Web Full Stack Developer Internship</h3>
+          <p>EduSkills, 2024</p>
+          <a href="#" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card internship">
+        <img src="cisconetwking.png" alt="Networking Virtual Internship">
+        <div class="cert-info">
+          <h3>Networking Virtual Internship</h3>
+          <p>Cisco Networking Academy & AICTE, 2024</p>
+          <a href="#" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card course">
+        <img src="edxpython.png" alt="EdX Python Programming">
+        <div class="cert-info">
+          <h3>Python Programming</h3>
+          <p>EdX Online Course, Jul–Oct 2023</p>
+          <a href="#" target="_blank">View Certificate</a>
+        </div>
+      </div>
+
+      <div class="cert-card course">
+        <img src="edxjava.png" alt="Java Programming Fundamentals">
+        <div class="cert-info">
+          <h3>Java Programming Fundamentals</h3>
+          <p>EdX Online Course, Jan–Apr 2023</p>
+          <a href="#" target="_blank">View Certificate</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements" class="section">
+  <div class="section-content">
+    <h2>Achievements</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="achievements1.jpg" alt="Cricket Achievement" class="project-img">
+        <div class="project-info">
+          <h3>EENADU Cricket Tournament 2024-25</h3>
+          <p>Runner-up position in regional cricket tournament</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="pythonhackerrankbasic.jpg" alt="HackerRank Python" class="project-img">
+        <div class="project-info">
+          <h3>Verified Skills: Python</h3>
+          <p>HackerRank certified Python programming skills</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="sqlhackerrankbasic.jpg" alt="HackerRank SQL" class="project-img">
+        <div class="project-info">
+          <h3>Verified Skills: SQL</h3>
+          <p>HackerRank certified SQL database skills</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Hobbies -->
+<section id="hobbies" class="section">
+  <div class="section-content">
+    <h2>Hobbies & Interests</h2>
+    <ul class="hobbies-list">
+      <li>Fitness enthusiast, personal well-being</li>
+      <li>Cricket & basketball player</li>
+      <li>Photography hobbyist</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+  <div class="section-content">
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <i class="fas fa-envelope"></i>
+        <p><a href="mailto:dharshanamesh04@gmail.com">Email Me</a></p>
+      </div>
+      <div class="contact-card">
+        <i class="fab fa-linkedin"></i>
+        <p><a href="https://linkedin.com/in/dharshan-amesh04" target="_blank">LinkedIn</a></p>
+      </div>
+      <div class="contact-card">
+        <i class="fab fa-github"></i>
+        <p><a href="https://github.com/dharshanamesh04" target="_blank">GitHub</a></p>
+      </div>
+      <div class="contact-card">
+        <i class="fab fa-instagram"></i>
+        <p><a href="https://www.instagram.com/dharshan_amesh04/" target="_blank">Instagram</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Juthuka Dharshan Amesh. All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
